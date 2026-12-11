@@ -1,0 +1,33 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+    int score;                 // Variable Declaration
+    cin>>score;               // Variable Initialization
+    cout<<"WELOCME TO CHAI WITH CPP!!"<<endl;
+    cout<<"Your score is: "<<score<<endl;     // Variable Usage
+    return 0;
+}
+
+
+
+
+#include <iostream>
+using namespace std;    
+int main()
+{
+    int sawaniBalance=500;
+    // int sawani_Balance;
+    // int _sawaniBalance;
+
+    int score;                 
+    cin>>score;
+    
+
+    const int uid=206241301;           // Constant Variable Declaration and Initialization
+     
+    cout<<"balance is: "<<sawaniBalance<<endl;
+    cout<<"your score is: "<<score<<endl;
+    cout<<"your uid is: "<<uid<<endl;
+    return 0;
+}
