@@ -1,0 +1,47 @@
+#include<iostream>
+#include<cstdio>
+using namespace std;
+int main()
+{
+    int teaLeaves= 50;
+    float temperature= 85.5555555;
+    double priceOfTea= 299.999999999995;
+    char teaGrade= 'ABCD';
+    bool isTeaHot= 'true';
+
+    cout<<"teaGrade: "<<teaGrade<<endl;
+    printf("temperature: %.3f\n", temperature);
+    cout<<"priceOfTea: "<<priceOfTea<<endl;
+    cout<<"teaLeaves: "<<teaLeaves<<endl;
+    cout<<"isTeaHot: "<<isTeaHot<<endl;
+    
+
+
+    return 0;
+
+
+
+}
+
+
+
+
+
+#include<iostream>
+#include<cstdio> 
+using namespace std;    
+int main()
+{
+    unsigned int teaLeaves= -50;           //GARBAGE VALUE= teaLeaves: 4294967246
+    float temperature= 85.5555555;
+    double priceOfTea= 299.999999999995;
+    char teaGrade= 'A';
+    bool isTeaHot= 'true';
+
+    long largeTeaStorage= 9999999;      //GARBAGE VALUE= largeTeaStorage: 1000000000000000000
+
+    cout<<"teaLeaves: "<<teaLeaves<<endl;
+    cout<<"largeTeaStorage: "<<largeTeaStorage<<endl;
+
+}
+
