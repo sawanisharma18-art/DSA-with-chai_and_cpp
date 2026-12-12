@@ -1,0 +1,17 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+    float teaPrice= 299.95;
+    int roundedPrice= (int)teaPrice;      //Typecasting
+     
+    int teaquantity= 5;
+    
+    int totalprice= teaquantity*teaPrice;      //Typecasting
+    double total_price= teaquantity*teaPrice;      //Typecasting
+
+    cout<<"roundedPrice: "<<roundedPrice<<endl;
+    cout<<"totalprice: "<<totalprice<<endl;
+    cout<<"double total_price: "<<total_price<<endl;
+    return 0;
+}
