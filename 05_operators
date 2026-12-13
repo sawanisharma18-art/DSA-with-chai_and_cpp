@@ -1,0 +1,120 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+    int cups;
+    double pricePerCup, totalPrice, discountedPrice;
+
+    cout<<"Enter number of cups you want.";
+    cin>>cups;
+
+    cout<<"Enter price per cup.";
+    cin>>pricePerCup;
+
+    totalPrice= cups * pricePerCup;
+
+    //APPLY 5% DICOUNT IF PRICE IS ABOVE 100.
+     
+    if(totalPrice>100)
+    {
+        discountedPrice= totalPrice-(totalPrice*0.05);
+        cout<<"DISCOUNTED PRICE IS:"<<discountedPrice<<endl;
+
+    }
+    else
+    {
+        cout<<"TOTAL PRICE IS:"<<totalPrice<<endl;
+    }
+
+}
+
+
+
+
+
+#include<iostream>
+using namespace std;
+int main()
+{
+    int teaBag;
+    cout<<"HOW MANY TEA BAG YOU HAVE:";
+    cin>>teaBag;
+
+    if(teaBag<10)
+    {
+       teaBag+=5;                               // teaBag=teaBag+5;
+        cout<<"YOUR TOTAL TEA BAGS ARE:"<<teaBag;
+    }
+    else
+    {
+        cout<<"YOUR TOTAL TEA BAGS ARE:"<<teaBag;
+    }
+
+}
+
+
+
+
+
+
+#include<iostream>
+using namespace std;
+int main()
+{
+    int cups;
+    cout<<"ENTER NUMBER OF CUPS YOU HAVE:"<<endl;
+    cin>>cups;
+
+
+    if(cups>=20)
+    {
+        cout<<"YOU WILL GET A \"GOLD\" BADGE!!"<<endl;
+    }
+
+    else if(cups>=10 && cups<=20)
+    {
+        cout<<"YOU WILL GET A \"SILVER\" BADGE!!"<<endl;
+    }
+
+    else
+    {
+        cout<<"YOU WILL GET A \"BRONZE\" BADGE!!"<<endl;
+    }
+    
+
+    return 0;
+
+
+}
+
+
+
+
+
+
+
+#include<iostream>
+using namespace std;
+int main()
+{
+    int cups;
+    bool isStudent;
+
+    cout<<"ARE YOU A STUDENT??(1 for YES and 0 for NO)"<<endl;
+    cin>>isStudent;
+
+    cout<<"HOW MANY CUPS HAVE YOU PURCHASED??"<<endl;
+    cin>>cups;
+
+    if(isStudent || cups>=15)
+    {
+        cout<<"YOU ARE ELIGIBLE FOR A DISCOUNT!!!"<<endl;
+    }
+
+
+    else
+    {
+        cout<<"YOU ARE NOT ELIGIBLE FOR A DISCOUNT!!!"<<endl;
+    }
+
+} 
