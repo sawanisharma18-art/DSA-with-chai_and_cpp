@@ -1,0 +1,128 @@
+#include<iostream>
+#include<string>
+using namespace std;
+int main()
+{
+    string teaOrder;
+    cout<<"Enter your order:"<<endl;
+    getline(cin, teaOrder);                                   // (cin >> teaOrder) → Reads only one word
+                                                              //(getline(cin, teaOrder)) → Reads the complete line, including spaces.
+
+    if(teaOrder== "GREEN TEA" )
+    {
+        cout<<"ORDER CONFIRMED." << endl;
+    }
+    return 0; 
+    
+}
+
+
+
+
+
+
+
+ #include<iostream>
+#include<string>
+using namespace std;
+int main()
+{
+    int openingHours;
+    cout<<"ENTER THE CURRENT HOUR(0-23hr):"<<endl;
+    cin >>openingHours;
+
+    if(openingHours>=8 && openingHours<=18)
+    {
+        cout<<"TEA SHOP IS OPEN !!"<<endl;
+    }
+
+    else
+    {
+        cout<<"SORRY !! TEA SHOP IS CLOSED."<<endl;
+    }
+
+    return 0;
+}
+
+
+
+
+
+
+
+#include<iostream>
+using namespace std;
+int main()
+{
+    int teaCups;
+    cout<<"ENTER NUMBER OF CUPS YOU HAD:"<<endl;
+    cin>>teaCups;
+
+
+    double pricePerCup=3.5;
+    double totalPrice= teaCups*pricePerCup;
+
+    if(teaCups>20)
+    {
+        totalPrice=totalPrice*0.80;                                 //20% dicount
+        cout<<"Amount to be paid:"<<totalPrice<<endl;
+    }
+
+    else if(teaCups<=20 && teaCups>=10)
+    {
+        totalPrice=totalPrice*0.90;                                //10% discount
+        cout<<"Amount to be paid:"<<totalPrice<<endl;
+    }
+
+    else
+    {
+        cout<<"Amount to be paid:"<<totalPrice<<endl;
+    }
+}
+
+
+
+
+
+#include<iostream>
+using namespace std;
+int main()
+{
+    int teaChoice;
+    double price;
+
+    cout<<"SELECT YOUR TEA:"<<endl;
+    cout<<"1. GREEN TEA \n";
+    cout<<"2. LEMON TEA \n";
+    cout<<"3. OOLONG TEA \n";
+    cout<<"ENTER YOUR CHOICE IN NUMBER:"<<endl;
+
+    cin>>teaChoice;
+
+    switch (teaChoice)
+    {
+    case 1:
+        price=2.0;
+        cout<<"YOU SELECTED GREEN TEA. PRICE:\n"<<price<<endl;
+        break;
+    
+    case 2:
+        price=3.0;
+        cout<<"YOU SELECTED LEMON TEA . PRICE:\n"<<price<<endl;
+        break;
+
+    case 3:
+        price=4.0;
+        cout<<"YOU SELECTED OBLONG TEA. PRICE: \n"<<price<<endl;
+        break;
+
+    default:
+        cout<<"INVALID CHOICE. \n";
+        break;
+    }
+}
+
+
+
+
+
