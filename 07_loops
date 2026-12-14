@@ -1,0 +1,151 @@
+ #include <iostream>
+ #include<string>
+using namespace std;
+int main()
+{
+    int cups;
+    cout<<"ENTER NUMBER OF TEA CUPS TO SERVE:\n";
+    cin>>cups;
+
+                                                                     //while loop
+
+    while (cups>=0)
+    {
+       
+       cout<<"SERVING CUP OF TEA \n"<<cups<<" REMAINING"<<endl;
+       cups--;
+    }
+    
+
+    cout<<"ALL TEA CUPS ARE SERVED!! \n";
+
+    return 0;
+}
+
+
+
+
+
+
+#include <iostream>
+#include<string>
+using namespace std;
+int main()
+{
+    string response;
+  
+                                                                     //do while loop
+    do
+    {
+        cout<<"DO YOU WANT MORE TEA (YES/NO): \n";
+        cin>>response;
+    }
+
+    while(!(response == "NO" || response == "No" || response == "no"));
+}
+
+
+
+
+
+#include <iostream>
+#include<string>
+using namespace std;
+int main()
+{
+    int teaCups;
+    cout<<"ENTER NO. OF CUPS YOU WANT:" <<endl;
+    cin>>teaCups;
+
+    for (int i = 1; i <= teaCups; i++)                              //for loop
+    {
+        cout<<"Brewing " << i <<" cup of tea...."<<endl;
+    }
+    
+    cout<<"ALL CUPS ARE DONE!! ";
+
+   return 0;
+
+
+}
+
+
+
+
+
+#include <iostream>
+#include<string>
+using namespace std;
+int main()
+{
+    string response;
+    cout <<"ENTER YOUR RESPONSE: "<< response<<endl;
+    cin>>response;
+
+
+    while(true)
+    {
+        cout<<"DO YOU WANT MORE TEA? (TYPE \"STOP\" TO EXIT)"<<endl;
+        getline(cin,response);
+        
+        if(response== "STOP" || response=="stop")
+        {
+            //exit the loop
+            break;                                         //BREAK KEYWORD
+        }
+
+        cout<<"HERE IS YOUR ANOTHER CUP OF TEA."<<endl;
+
+    }
+    cout<<"NO MORE TEA WILL BE SERVED TO YOU.";
+}
+
+
+
+
+
+
+#include <iostream>
+#include<string>
+using namespace std;
+int main()
+{
+    string teaType[5]={"GREEN TEA","BLACK TEA","LEMON TEA","ORANGE TEA","OOLONG TEA"};
+ 
+    
+    for (int i = 0; i < 5; i++)
+    {
+        if(teaType[i]=="GREEN TEA" || teaType[i]=="green tea")
+        {
+            cout<<"SKIPPING THE "<< teaType[i] <<endl;
+            continue;                                                      //CONTINUE KEYWORD-- REMOVE ONLY ONE ITERATION
+        }
+       cout<<" BREWING "<<teaType[i]<<"...."<<endl;
+    }
+    
+}
+
+
+
+
+
+
+#include <iostream>
+#include<string>
+using namespace std;
+int main()
+
+{string teaType[5]={"GREEN TEA","BLACK TEA","LEMON TEA","ORANGE TEA","OOLONG TEA"};
+ 
+    for (int i = 0; i < 5; i++)                                            //nested loops
+    {
+        cout<<"Brewing "<<teaType[i]<<endl;
+        for (int j = 1; j <=3; j++)
+        {
+            cout<<"Brewing "<<j<<" cup of "<<teaType[i]<<endl;
+
+        }
+        
+    }
+    
+}
