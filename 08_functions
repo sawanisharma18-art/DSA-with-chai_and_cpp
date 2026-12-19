@@ -1,0 +1,136 @@
+//returnType functionName(parameters)
+//{
+//  function body
+//}
+
+
+void
+
+#include<iostream>
+using namespace std;
+
+
+int checkTemperature(int temperature)
+{
+    return temperature ;
+}
+
+// DECLARATIN OF FUNCTION
+void teaServe(int cups);
+
+void makeChai()
+{
+    cout<<"Boiling water, Adding tea leaves, Straining and Serving... "<<endl;
+}
+
+
+
+DEFINITION OF FUNCTION
+void teaServe(int cups)
+{
+    cout<<"SERVING "<<cups<<" OF TEA"<<endl;
+}
+
+
+void teaServe(string teaType)                            //FUNCTION OVERLOADING
+{
+    
+    cout<<"SERVING : "<< teaType <<endl;   
+}
+
+void teaServe(int cups, int teaLeaves)                   //FUNCTION OVERLOADING
+{
+    cout<<" "
+}
+
+
+
+int main()
+{
+    int temp=checkTemperature(50);
+    cout<<"TEMPERATURE IS: "<<temp<<" DEGREES"<<endl;
+    teaServe(5);                                        //CALLING A FUNCTION
+    makeChai();   
+    teaServe("LEMON TEA....");                                    //CALLING A FUNCTION                                                                                   
+    return 0;
+}
+
+
+
+
+
+
+             
+//PASS BY FUNCTION //PASS BY REFERENCE
+#include <iostream>
+using namespace std;
+
+void pourChai(int cups)
+{
+    cups=cups+5;                                 //PASS BY VALUE:a copy of the original variable is passed to the function. Changes made inside the function do NOT affect the original variable.
+                                                    Pass by Value = Changes do not affect the original variable.
+
+    cout<<"Poured cups:"<<cups<<endl;
+}
+
+
+int main()
+{
+    int chaiCups=2;
+    pourChai(chaiCups);  
+    cout<<"Total cups are:"<< chaiCups<<endl;
+
+    return 0;
+     
+}
+
+
+
+
+#include <iostream>
+using namespace std;
+
+void pourChai(int &cups)                                 //PASS BY REFERENCE: the original variable is passed to the function using a reference. Changes made inside the function affect the original variable.
+{                                                        //Pass by Reference = Changes affect the original variable.
+    cups=cups+5;                                
+    cout<<"Poured cups:"<<cups<<endl;
+}
+
+
+int main()
+{
+    int chaiCups=2;
+    pourChai(chaiCups);  
+    cout<<"Total cups are:"<< chaiCups<<endl;
+
+    return 0;
+}
+
+
+
+
+
+
+
+// LAMDA FUNCTIONS
+#include<iostream>
+using namespace std;
+
+int helloChai(){
+
+}
+
+
+int main()
+{
+    //lamda
+     auto preparedChai = [](int cups)
+    {
+        cout<<"PREPARING "<< cups <<" CUPS OF TEA"<<endl;
+    };
+
+    preparedChai(4);
+
+
+    return 0;
+}
