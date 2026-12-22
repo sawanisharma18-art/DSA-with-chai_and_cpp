@@ -1,0 +1,28 @@
+#include<iostream>
+#include<cstdio>
+#include<string>
+using namespace std;
+int main() 
+{
+    string teaType;
+    int teaQuantity;
+    float teaPrice;
+    char teaRating;
+
+    float total_price=static_cast<float>(teaQuantity) * teaPrice;          //Typecasting
+
+    float roundedPrice=total_price * 1.1;                                  //Typecasting
+
+    cout<<"What type of tea you want to buy??"<<endl;
+    cin>>teaType;
+    cout<<"What is the price of the tea??"<<endl;
+    cin>>teaPrice;
+    cout<<"What is the rating of the tea??"<<endl;
+    cin>>teaRating; 
+
+    cout<<"You have selected \" "<<teaType<<" \" tea which costs $ \" "<<teaPrice<< "\" and has a rating of \""<<teaRating<<"\"."<<endl;
+    cout<<"You have selected \" "<<teaType<<" \" which costs you $ \" "<<roundedPrice<<" \" which has a rating of \" "<<teaRating<<" \"."<<endl;
+
+
+    return 0;
+} 
