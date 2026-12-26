@@ -1,0 +1,150 @@
+// //CONDITIONAL STATEMENTS
+// //Q1
+
+// #include<iostream>
+// using namespace std;
+// int main()
+// {
+//     int i=1;
+//     int j=1;
+//     cin>>i;
+//     cin>>j;
+//     int firstLastdigit= i%10;
+//     int secondLastdigit= j%10;
+
+//     if(firstLastdigit==secondLastdigit)
+//     {
+//         cout<<"same";
+//     }
+//     else{
+//         cout<<"different";
+//     }
+    
+
+
+// }
+
+
+
+
+// //Q2 COLLEGE ADMISSION
+
+// #include<iostream>
+// using namespace std;
+// int main()
+// {
+//     int entrancemarks;
+//     int twelvemarks;
+//     cout<<"enter your entrance marks"<<endl;
+//     cin>>entrancemarks;
+    
+//     if(entrancemarks>=60)
+//     {
+//         cout<<"enter your twelveth marks"<<endl;
+//         cin>>twelvemarks;
+
+//         if(twelvemarks>=60)
+//         {
+//            cout<<"admission confirmed"<<endl;
+//         }   
+//     }
+//     else {
+//         cout<<"admission rejected"<<endl;
+//     }
+// }
+
+
+
+
+
+// //Q3 QUADRANT
+
+// #include<iostream>
+// using namespace std;
+// int main()
+// {
+//     int x,y;
+//     cin>>x>>y;
+
+//     if(x>0)
+//     {
+//         if(y>0)
+//         cout<<"1st quadrant";
+//         else{
+//             cout<<""
+//         }
+//     }
+// }
+
+
+
+//Q4 library fine
+
+// //LOOPS
+// //Q5 PRINT CUBES
+
+
+// #include<iostream>
+// using namespace std;
+// int main()
+// {
+//     int num;
+//     cin>>num;
+
+//     for(int num=1;num<=5;num++)
+//     {
+//         int cube=num*num*num;
+//         cout<<"cube:"<<cube<<endl;
+//     }
+// }
+
+
+
+// //Q6 find smallest number
+
+// #include<iostream>
+// using namespace std;
+// int main()
+// {
+//     int small;
+//     cin>>small;
+
+//     for(int i=1;i<5;i++)
+//     {
+//         int current;
+//         cin>>current;
+
+//         if(current<small)
+//         {
+//             small=current;
+//         }
+//     }
+
+//     cout<<small<<endl;
+// }
+
+
+
+
+
+//Q7 PRINT ALL FACTORS
+
+#include<iostream>
+using namespace std;
+
+int main() 
+{
+    int n;
+    cin >> n;
+    for (int i = 1; i <= n; i++) 
+    {
+        if (n % i == 0) 
+        {
+            cout << i << " ";
+        }
+    }
+
+    cout << '\n';
+
+return 0;
+}
